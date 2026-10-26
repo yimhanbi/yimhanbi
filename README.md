@@ -1,21 +1,5 @@
 # Hi, I'm Hanbi! 
 
-<p align="center">
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-  <img src="https://media.tenor.com/uTPjWHftYcgAAAAi/pixel-heart.gif" width="70" />
-
-  
-</p>
-
 ## About Me
 <img src="https://i.pinimg.com/originals/f3/04/e5/f304e5d429a1e9447e17478787878787.gif" align="right" width="150px">
 
