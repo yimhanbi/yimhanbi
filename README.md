@@ -41,6 +41,19 @@ LLM 기반 특허 검색 웹 서비스 개발을 주도했으며, Android·Wear 
 
 ## Tech Stack & Tools
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=white" alt="Elasticsearch" />
+</p>
+
 | 분야 | 기술 |
 | --- | --- |
 | Computer Vision | Python, PyTorch, OpenCV, Semantic Segmentation |
@@ -51,6 +64,13 @@ LLM 기반 특허 검색 웹 서비스 개발을 주도했으며, Android·Wear 
 
 - **한양대학교 대학원 정보보호학과** · 석사과정, 2027년 2월 졸업 예정
 - **동서대학교 정보보안학과** · 학사, 2024년 8월 졸업
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://stats-github-readme.vercel.app/api?username=yimhanbi&amp;show_icons=true&amp;theme=rose_pine" alt="Hanbi's GitHub stats" />
+  <img src="https://stats-github-readme.vercel.app/api/top-langs/?username=yimhanbi&amp;layout=compact&amp;theme=rose_pine" alt="Hanbi's most-used GitHub languages" />
+</p>
 
 ## Contact
 
